@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Cafe Finder | Discover Your Coffee Spot</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="navbar">
+    <a href="#" class="logo">☕ Cafe Finder</a>
+    <span class="tagline">Find your perfect coffee spot</span>
+  </header>
+
+  <main class="container">
+
+    <section class="hero">
+      <p class="eyebrow">YOUR NEXT COFFEE ADVENTURE</p>
+
+      <h1>Find your perfect<br>
+        <span>coffee spot.</span>
+      </h1>
+
+      <p class="description">
+        Discover amazing cafes around you.
+        Explore, compare and find your next favourite place.
+      </p>
+
+      <div class="search-area">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search cafe by name..."
+        >
+
+        <button id="locationBtn">
+          📍 Find Near Me
+        </button>
+      </div>
+
+      <p id="status" class="status">
+        Click Find Near Me to discover cafes.
+      </p>
+    </section>
+
+    <section class="content">
+
+      <div class="results-header">
+        <div>
+          <h2>Explore Cafes</h2>
+          <p id="resultCount">Discover your next favourite cafe.</p>
+        </div>
+
+        <select id="ratingFilter">
+          <option value="0">All Ratings</option>
+          <option value="3">3+ Stars</option>
+          <option value="4">4+ Stars</option>
+          <option value="4.5">4.5+ Stars</option>
+        </select>
+      </div>
+
+      <div class="main-layout">
+
+        <div id="cafeList" class="cafe-list">
+          <!-- Cafe cards appear here -->
+        </div>
+
+        <div id="map" class="map">
+          <div class="map-placeholder">
+            <span>📍</span>
+            <h3>Your cafe map</h3>
+            <p>Find nearby cafes to display them here.</p>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Made with ☕ and JavaScript | Cafe Finder</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
